@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="480" viewBox="0 0 680 480" style="background:#FFFFFF">
+<style>text { font-family: 'DejaVu Sans', 'Lato', Arial, sans-serif; }</style>
+<rect x="0" y="0" width="680" height="480" fill="#FFFFFF"/>
+<text x="340.00" y="31.61" font-size="17.0" fill="#0F172A" text-anchor="middle" font-weight="bold">Cross-Layer Routing Covariance Spectrum</text>
+<text x="340.00" y="51.74" font-size="11.5" fill="#475569" text-anchor="middle">Stacked checkpoint gate.weight reveals a shared low-dimensional routing subspace</text>
+<rect x="84.00" y="76.00" width="562.00" height="336.00" fill="#FAFCFF" stroke="#CBD5E1" stroke-width="1.20"/>
+<rect x="85.00" y="77.00" width="133.81" height="334.00" fill="#DBEAFE" fill-opacity="0.380"/>
+<text x="150.90" y="96.74" font-size="11.0" fill="#1E40AF" text-anchor="middle" font-weight="bold">Low-dim routing</text>
+<text x="150.90" y="111.74" font-size="11.0" fill="#1E40AF" text-anchor="middle" font-weight="bold">subspace</text>
+<line x1="84.00" y1="371.62" x2="646.00" y2="371.62" stroke="#E2E8F0" stroke-width="1.00"/>
+<text x="76.00" y="374.51" font-size="11.5" fill="#475569" text-anchor="end">0.5</text>
+<line x1="84.00" y1="331.25" x2="646.00" y2="331.25" stroke="#E2E8F0" stroke-width="1.00"/>
+<text x="76.00" y="334.14" font-size="11.5" fill="#475569" text-anchor="end">1</text>
+<line x1="84.00" y1="290.87" x2="646.00" y2="290.87" stroke="#E2E8F0" stroke-width="1.00"/>
+<text x="76.00" y="293.76" font-size="11.5" fill="#475569" text-anchor="end">2</text>
+<line x1="84.00" y1="237.50" x2="646.00" y2="237.50" stroke="#E2E8F0" stroke-width="1.00"/>
+<text x="76.00" y="240.39" font-size="11.5" fill="#475569" text-anchor="end">5</text>
+<line x1="84.00" y1="197.13" x2="646.00" y2="197.13" stroke="#E2E8F0" stroke-width="1.00"/>
+<text x="76.00" y="200.02" font-size="11.5" fill="#475569" text-anchor="end">10</text>
+<line x1="84.00" y1="156.75" x2="646.00" y2="156.75" stroke="#E2E8F0" stroke-width="1.00"/>
+<text x="76.00" y="159.64" font-size="11.5" fill="#475569" text-anchor="end">20</text>
+<line x1="84.00" y1="103.38" x2="646.00" y2="103.38" stroke="#E2E8F0" stroke-width="1.00"/>
+<text x="76.00" y="106.27" font-size="11.5" fill="#475569" text-anchor="end">50</text>
+<line x1="84.00" y1="76.00" x2="84.00" y2="412.00" stroke="#F1F5F9" stroke-width="1.00"/>
+<line x1="84.00" y1="412.00" x2="84.00" y2="417.00" stroke="#64748B" stroke-width="1.20"/>
+<text x="84.00" y="432.89" font-size="11.5" fill="#475569" text-anchor="middle">1</text>
+<line x1="217.81" y1="76.00" x2="217.81" y2="412.00" stroke="#F1F5F9" stroke-width="1.00"/>
+<line x1="217.81" y1="412.00" x2="217.81" y2="417.00" stroke="#64748B" stroke-width="1.20"/>
+<text x="217.81" y="432.89" font-size="11.5" fill="#475569" text-anchor="middle">16</text>
+<line x1="360.54" y1="76.00" x2="360.54" y2="412.00" stroke="#F1F5F9" stroke-width="1.00"/>
+<line x1="360.54" y1="412.00" x2="360.54" y2="417.00" stroke="#64748B" stroke-width="1.20"/>
+<text x="360.54" y="432.89" font-size="11.5" fill="#475569" text-anchor="middle">32</text>
+<line x1="503.27" y1="76.00" x2="503.27" y2="412.00" stroke="#F1F5F9" stroke-width="1.00"/>
+<line x1="503.27" y1="412.00" x2="503.27" y2="417.00" stroke="#64748B" stroke-width="1.20"/>
+<text x="503.27" y="432.89" font-size="11.5" fill="#475569" text-anchor="middle">48</text>
+<line x1="646.00" y1="76.00" x2="646.00" y2="412.00" stroke="#F1F5F9" stroke-width="1.00"/>
+<line x1="646.00" y1="412.00" x2="646.00" y2="417.00" stroke="#64748B" stroke-width="1.20"/>
+<text x="646.00" y="432.89" font-size="11.5" fill="#475569" text-anchor="middle">64</text>
+<line x1="84.00" y1="369.34" x2="646.00" y2="369.34" stroke="#64748B" stroke-width="1.50" stroke-dasharray="6.0,4.0"/>
+<text x="636.00" y="360.23" font-size="11.0" fill="#475569" text-anchor="end" font-style="italic">Noise-floor median ≈ 0.50</text>
+<polyline points="84.00,115.46 92.92,136.40 101.84,146.89 110.76,152.20 119.68,160.42 128.60,166.46 137.52,171.91 146.44,176.49 155.37,179.41 164.29,181.82 173.21,182.33 182.13,185.93 191.05,186.76 199.97,187.98 208.89,189.44 217.81,190.50 226.73,191.86 235.65,192.90 244.57,194.26 253.49,195.12 262.41,195.24 271.33,196.48 280.25,197.39 289.17,197.52 298.10,199.16 307.02,199.40 315.94,199.89 324.86,200.46 333.78,201.51 342.70,202.33 351.62,203.42 360.54,203.56 369.46,204.11 378.38,205.62 387.30,206.35 396.22,206.95 405.14,207.66 414.06,208.13 422.98,208.24 431.90,209.02 440.83,209.40 449.75,210.20 458.67,210.45 467.59,211.06 476.51,211.41 485.43,211.61 494.35,212.04 503.27,212.68 512.19,213.18 521.11,213.50 530.03,214.22 538.95,214.50 547.87,214.84 556.79,214.91 565.71,215.43 574.63,216.15 583.56,216.65 592.48,216.84 601.40,217.05 610.32,217.47 619.24,218.02 628.16,218.47 637.08,218.60 646.00,219.14" fill="none" stroke="#1D4ED8" stroke-width="3.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="84.00,131.77 92.92,141.14 101.84,144.71 110.76,149.93 119.68,164.60 128.60,167.33 137.52,173.19 146.44,174.86 155.37,178.10 164.29,179.71 173.21,182.11 182.13,183.73 191.05,185.24 199.97,187.35 208.89,187.60 217.81,189.42 226.73,190.26 235.65,191.53 244.57,191.73 253.49,192.49 262.41,193.13 271.33,194.68 280.25,194.93 289.17,195.96 298.10,197.00 307.02,197.39 315.94,197.94 324.86,199.45 333.78,199.70 342.70,200.26 351.62,201.00 360.54,201.71 369.46,202.74 378.38,203.44 387.30,203.92 396.22,204.43 405.14,204.68 414.06,204.94 422.98,205.81 431.90,206.32 440.83,207.01 449.75,207.17 458.67,207.93 467.59,208.34 476.51,208.87 485.43,209.81 494.35,209.99 503.27,210.30 512.19,210.81 521.11,211.31 530.03,211.99 538.95,212.33 547.87,212.56 556.79,213.10 565.71,213.54 574.63,213.87 583.56,214.15 592.48,214.65 601.40,215.26 610.32,215.65 619.24,215.86 628.16,216.25 637.08,216.51 646.00,216.68" fill="none" stroke="#0D9488" stroke-width="3.00" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="84.00" cy="115.46" r="4.50" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.30"/>
+<circle cx="84.00" cy="131.77" r="4.50" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.30"/>
+<rect x="232.00" y="118.00" width="200.00" height="26.00" rx="5.00" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.10"/>
+<text x="332.00" y="134.57" font-size="11.5" fill="#1D4ED8" text-anchor="middle" font-weight="bold">DSv4.1: 40.6 (82.1× median)</text>
+<line x1="89.00" y1="115.46" x2="232.00" y2="131.00" stroke="#1D4ED8" stroke-width="1.30" stroke-dasharray="3.0,2.0"/>
+<rect x="232.00" y="154.00" width="200.00" height="26.00" rx="5.00" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.10"/>
+<text x="332.00" y="170.74" font-size="11.5" fill="#0F766E" text-anchor="middle" font-weight="bold">Inkling: 30.7 (54.9× median)</text>
+<line x1="89.00" y1="131.77" x2="232.00" y2="167.00" stroke="#0D9488" stroke-width="1.30" stroke-dasharray="3.0,2.0"/>
+<rect x="442.00" y="90.00" width="192.00" height="58.00" rx="5.00" fill="#FFFFFF" fill-opacity="0.950" stroke="#CBD5E1" stroke-width="1.00"/>
+<line x1="454.00" y1="109.00" x2="478.00" y2="109.00" stroke="#1D4ED8" stroke-width="3.00"/>
+<text x="486.00" y="112.57" font-size="11.5" fill="#0F172A" text-anchor="start">DSv4.1-Flash (40L)</text>
+<line x1="454.00" y1="131.00" x2="478.00" y2="131.00" stroke="#0D9488" stroke-width="3.00"/>
+<text x="486.00" y="134.74" font-size="11.5" fill="#0F172A" text-anchor="start">Inkling-FP8 (64L)</text>
+<text x="365.00" y="460.25" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="bold">Eigenvalue Rank of Σ_route (Top 64)</text>
+<text x="30.00" y="244.00" font-size="12.5" fill="#334155" text-anchor="middle" dominant-baseline="central" font-weight="bold" transform="rotate(-90.0 30.00 244.00)">Eigenvalue (log scale)</text>
+</svg>
